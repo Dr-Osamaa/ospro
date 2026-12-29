@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معمل الحلقة الأولى: الأمن السيبراني من الصفر</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 20% -10%, #1b2a4a 0%, #0b1220 55%, #070a12 100%);
+  font-family:"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;color:#e8edf7;line-height:1.9}
+.wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+h1{font-size:30px;line-height:1.5;margin:0 0 10px}
+.sub{color:#9aa4b8;font-size:17px;margin:0 0 34px}
+.steps{display:grid;gap:14px;margin:0 0 34px;padding:0;list-style:none}
+.steps li{background:rgba(18,25,40,.92);border:1px solid rgba(120,150,210,.22);border-radius:14px;padding:18px 20px;font-size:17px}
+.steps b{color:#ff5b50;margin-inline-end:8px}
+.links{margin:0 0 38px}
+.links a{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-size:16px;background:#2f6bff;color:#fff}
+h2{font-size:21px;margin:0 0 14px}
+.check{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.check li{position:relative;padding-inline-start:30px;font-size:16px;color:#c7cede}
+.check li::before{content:"—";position:absolute;inset-inline-start:0;color:#ff5b50}
+.note{margin-top:34px;font-size:14px;color:#7d879b}
+code{font-family:"DejaVu Sans Mono",monospace;background:#0d1424;padding:2px 6px;border-radius:6px;color:#9fd0ff}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>معمل الحلقة الأولى: الأمن السيبراني من الصفر</h1>
+<p class="sub">الصفحة اللي شفتها في الفيديو، حقيقية وشغالة هنا. مفيش أداة خاصة ومفيش حاجة مخبّية: المتصفح اللي على جهازك كفاية.</p>
+
+<ul class="steps">
+<li><b>١</b> افتح <a href="login.html">صفحة الدرس</a>، ودوس كليك يمين في أي حتة، واختار آخر واحد تحت: <code>Inspect</code>.</li>
+<li><b>٢</b> في لوحة العناصر افتح <code>body</code> ثم <code>form</code>، ودوّر على سطر الملاحظة اللي فوق الخانات.</li>
+<li><b>٣</b> غيّر الخاصية <code>type="password"</code> لـ <code>type="text"</code>، واكتب في خانة كلمة السر، وشوف الحروف.</li>
+</ul>
+
+<div class="links"><a href="login.html">افتح صفحة الدرس (16 سطر)</a></div>
+
+<h2>قبل ما تقفل الصفحة، اتأكد من الحاجات دي</h2>
+<ul class="check">
+<li>الصفحة كلها 16 سطر بالعدد، والملاحظة اللي فيها حساب الاختبار قدامك في نفس الملف.</li>
+<li>النقط السودا في خانة كلمة السر مش تشفير: غيّر الـ<code>type</code> والحروف تبان.</li>
+<li>اللي عملته عيش على جهازك بس. اضغط ريفريش وهترجع زي ما كانت بالظبط.</li>
+<li>افتح نفس الصفحة من موبايلك: النقط اللي شفتها عندك مش هتلاقيها عنده، لأن الأصل في السيرفر ما اتلمسش.</li>
+</ul>
+
+<p class="note">لو عايز الزرار يعمل دخول فعلًا، ضيف سطر واحد قبل <code>&lt;/body&gt;</code>: <code>&lt;script src="demo.js"&gt;&lt;/script&gt;</code> واكتب الملف بنفسك. الدرس كله إن أي حاجة بتوصل للمتصفح بتبقى في إيد المستخدم.</p>
+</div>
+</body>
+</html>
